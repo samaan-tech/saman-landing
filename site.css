@@ -330,6 +330,22 @@ a:hover { color: var(--saag-deep); }
   width: 132px;
 }
 
+.review-cta {
+  margin: 16px 0 0;
+}
+
+.review-cta a {
+  display: inline-block;
+  line-height: 0;
+}
+
+.review-cta img {
+  display: block;
+  width: auto;
+  height: 54px;
+  max-width: 100%;
+}
+
 .fine {
   margin: 12px 0 0;
   font-size: 13px;
@@ -1054,6 +1070,10 @@ a:hover { color: var(--saag-deep); }
   margin: 0 0 12px;
   color: var(--ink-soft);
   font-size: 15px;
+}
+
+.footer-cta .review-cta {
+  margin: 16px 0 0;
 }
 
 .footer-cta .name-note {
